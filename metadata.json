@@ -1,0 +1,6 @@
+{
+  "name": "VONIK | GANNY",
+  "description": "Aplicativo de streaming premium de músicas com design futurista, preto fosco, efeitos glow e som profissional.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
